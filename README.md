@@ -1,20 +1,39 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Hefboom - Aetherium
 
-# Run and deploy your AI Studio app
+**Description:** A high-fidelity interface for directional vector shifting and resonance visualization.
 
-This contains everything you need to run your app locally.
+## Overview
 
-View your app in AI Studio: https://ai.studio/apps/7052883d-be58-4e9e-b3ad-1ea255090382
+Hefboom is an advanced interface engineered for directional vector shifting and real-time resonance visualization within the Aetherium ecosystem. It provides precise analytical tools to map, manipulate, and observe complex vector fields and harmonic resonance patterns.
 
-## Run Locally
+## Features
 
-**Prerequisites:**  Node.js
+*   **Directional Vector Shifting:** Interactive tools for real-time manipulation of multidimensional vectors.
+*   **Resonance Visualization:** High-fidelity graphical rendering of harmonic resonance and frequency distribution.
+*   **Aetherium Integration:** Seamlessly connects with core telemetry and cognitive gateways for unified data processing.
 
+## Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Prerequisites
+
+*   Node.js
+
+### Local Development
+
+1.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+2.  **Configure API Key:** Set your `GEMINI_API_KEY` in the `.env.local` file.
+3.  **Run the application:**
+    ```bash
+    npm run dev
+    ```
+
+## Contribution
+
+Contributions are welcome. Please adhere to the project's architectural standards and contribution guidelines.
+
+## License
+
+[License Information]
